@@ -1,0 +1,12 @@
+{
+  "name": "ground-control-this-is-karen",
+  "version": "1.0.0",
+  "description": "Asymmetric co-op puzzle game — land a plane with help from Karen, a passive-aggressive AI ground control operator",
+  "type": "module",
+  "scripts": {
+    "dev": "npx serve .",
+    "start": "npx serve ."
+  },
+  "keywords": ["game", "puzzle", "voice", "openai", "realtime"],
+  "license": "MIT"
+}

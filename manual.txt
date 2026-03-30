@@ -1,0 +1,95 @@
+=== EMERGENCY LANDING MANUAL ===
+Ground Control Reference — Restricted Use
+
+--- COCKPIT IDENTIFIER REFERENCE ---
+
+The pilot can find a FLIGHT MANIFEST clipboard on the dashboard showing:
+- Flight Number (format: XX-0000)
+- Passenger Count
+- Aircraft Type (Boeing 737 / Airbus A320 / Embraer E175 / Bombardier CRJ-900)
+- Warning Lights: ENGINE, FUEL, HYDRAULIC, ELECTRICAL (each ON or OFF)
+
+Aircraft livery colors for reference:
+- Boeing 737 = Blue livery
+- Airbus A320 = White livery
+- Embraer E175 = Red livery
+- Bombardier CRJ-900 = Yellow livery
+
+--- MODULE 1: FUEL LINE VALVES ---
+
+The fuel system panel shows 3 to 5 colored fuel lines (Red, Blue, Yellow, Green, or White).
+Each line has a valve. The pilot must CLOSE exactly ONE correct valve.
+
+IF THERE ARE 3 FUEL LINES:
+- If there are no red lines, close the second valve.
+- Otherwise, if the last digit of the flight number is odd, close the last red line's valve.
+- Otherwise, if the FUEL warning light is on, close the first valve.
+- Otherwise, close the last valve.
+
+IF THERE ARE 4 FUEL LINES:
+- If there is more than one blue line and the ENGINE warning light is on, close the last blue line's valve.
+- Otherwise, if the last line is yellow and there are no red lines, close the first valve.
+- Otherwise, if the passenger count is over 100, close the third valve.
+- Otherwise, close the last valve.
+
+IF THERE ARE 5 FUEL LINES:
+- If the last line is green and the FUEL warning light is on, close the fourth valve.
+- Otherwise, if there is exactly one red line and more than one yellow line, close the first valve.
+- Otherwise, if there are no green lines, close the second valve.
+- Otherwise, if the aircraft livery is Red, close the third valve.
+- Otherwise, close the first valve.
+
+--- MODULE 2: RADIO FREQUENCY TUNING ---
+
+An emergency signal is flashing as a light pattern. The pilot must decode the
+signal to identify the distress word, then tune the radio to the correct frequency.
+
+SIGNAL DECODING (short flash = dot, long flash = dash):
+A: .- | B: -... | C: -.-. | D: -.. | E: .
+F: ..-. | G: --. | H: .... | I: .. | K: -.-
+L: .-.. | M: -- | N: -. | O: --- | P: .--.
+R: .-. | S: ... | T: - | U: ..- | V: ...-
+W: .-- | Y: -.--
+
+FREQUENCY TABLE:
+SOS  = 121.50 MHz | WARN = 122.10 MHz
+FUEL = 120.60 MHz | DIVE = 120.00 MHz
+GUST = 123.45 MHz | LOW  = 119.70 MHz
+FIRE = 119.40 MHz | AID  = 121.90 MHz
+ICE  = 118.30 MHz | HAIL = 122.75 MHz
+
+The pilot must tune the radio to the matching frequency and press TRANSMIT.
+
+--- MODULE 3: CIRCUIT BREAKER PANEL ---
+
+A panel with 4 circuit breakers, each labeled with a number (1-4, positions randomized).
+A warning display shows a number. The pilot must flip the correct breaker across 4 stages.
+Positions are numbered 1 through 4, left to right.
+
+STAGE 1:
+- Display shows 1: flip the breaker in position 2.
+- Display shows 2: flip the breaker in position 1.
+- Display shows 3: flip the breaker in position 3.
+- Display shows 4: flip the breaker labeled "4".
+
+STAGE 2:
+- Display shows 1: flip the breaker labeled "3".
+- Display shows 2: flip the breaker in the same position as Stage 1.
+- Display shows 3: flip the breaker in position 1.
+- Display shows 4: flip the breaker in the same position as Stage 1.
+
+STAGE 3:
+- Display shows 1: flip the breaker with the same label as Stage 2.
+- Display shows 2: flip the breaker with the same label as Stage 1.
+- Display shows 3: flip the breaker in position 4.
+- Display shows 4: flip the breaker labeled "1".
+
+STAGE 4:
+- Display shows 1: flip the breaker in the same position as Stage 2.
+- Display shows 2: flip the breaker in position 1.
+- Display shows 3: flip the breaker in the same position as Stage 1.
+- Display shows 4: flip the breaker with the same label as Stage 3.
+
+An incorrect flip resets the module to Stage 1 with new label positions.
+
+=== END OF MANUAL ===
