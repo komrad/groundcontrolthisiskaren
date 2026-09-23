@@ -1,12 +1,28 @@
 {
   "name": "ground-control-this-is-karen",
-  "version": "1.0.0",
-  "description": "Asymmetric co-op puzzle game — land a plane with help from Karen, a passive-aggressive AI ground control operator",
+  "version": "2.0.0",
+  "private": true,
   "type": "module",
+  "description": "Land a crippled airliner with the help of Karen, the least helpful ground controller alive. A KTANE-style asymmetric puzzle game with a GPT-Live voice expert.",
   "scripts": {
-    "dev": "npx serve .",
-    "start": "npx serve ."
+    "dev": "node --env-file-if-exists=.env server/index.mjs",
+    "build": "tsc --noEmit && vite build",
+    "start": "NODE_ENV=production node --env-file-if-exists=.env server/index.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "gen:images": "node --env-file=.env scripts/gen-images.mjs",
+    "gen:sfx": "node --env-file=.env scripts/gen-sfx.mjs",
+    "eval:manual": "node --env-file-if-exists=.env ./node_modules/vitest/vitest.mjs run --config vitest.eval.config.ts"
   },
-  "keywords": ["game", "puzzle", "voice", "openai", "realtime"],
-  "license": "MIT"
+  "dependencies": {
+    "express": "^5.2.1",
+    "three": "^0.186.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.2",
+    "@types/three": "^0.186.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.0",
+    "vitest": "^5.0.1"
+  }
 }

@@ -1,0 +1,741 @@
+{
+  "toggle_switch": {
+    "file": "toggle_switch.mp3",
+    "kind": "sfx",
+    "method": "sound-generation",
+    "prompt": "Heavy metal aircraft toggle switch flicked, sharp click with spring. Close-mic'd, dry, isolated single sound effect, no music, no reverb. Mechanical aviation cockpit hardware.",
+    "requestedDuration": 0.5,
+    "loop": false,
+    "apiLoop": false,
+    "lufsTarget": -14,
+    "processing": [
+      "trimmed",
+      "gain -1.0 dB (peak)"
+    ],
+    "generatedAt": "2026-09-22T18:31:31.324Z",
+    "duration": 0.16
+  },
+  "timer_tick": {
+    "file": "timer_tick.mp3",
+    "kind": "sfx",
+    "method": "sound-generation",
+    "prompt": "Single crisp digital clock tick, very short electronic click. Isolated, dry, no music.",
+    "requestedDuration": 0.2,
+    "loop": false,
+    "apiLoop": false,
+    "lufsTarget": -14,
+    "processing": [
+      "trimmed",
+      "gain +3.5 dB (peak)"
+    ],
+    "generatedAt": "2026-09-22T18:30:56.431Z",
+    "duration": 0.2
+  },
+  "wipers_loop": {
+    "file": "wipers_loop.mp3",
+    "kind": "sfx",
+    "method": "sound-generation",
+    "prompt": "Aircraft windshield wipers running at high speed, rhythmic heavy thumps and swishes. No music.",
+    "requestedDuration": 3,
+    "loop": true,
+    "apiLoop": true,
+    "lufsTarget": -24,
+    "processing": [
+      "gain -8.9 dB (from -15.1 LUFS)"
+    ],
+    "generatedAt": "2026-09-22T18:30:57.548Z",
+    "duration": 3
+  },
+  "knob_detent": {
+    "file": "knob_detent.mp3",
+    "kind": "sfx",
+    "method": "sound-generation",
+    "prompt": "Single tiny detent click of a rotary knob. Close-mic'd, dry, isolated single sound effect, no music, no reverb. Mechanical aviation cockpit hardware.",
+    "requestedDuration": 0.3,
+    "loop": false,
+    "apiLoop": false,
+    "lufsTarget": -14,
+    "processing": [
+      "trimmed",
+      "gain +0.1 dB (peak)"
+    ],
+    "generatedAt": "2026-09-22T18:31:31.351Z",
+    "duration": 0.199
+  },
+  "push_button": {
+    "file": "push_button.mp3",
+    "kind": "sfx",
+    "method": "sound-generation",
+    "prompt": "Chunky backlit cockpit push button pressed, plastic click. Close-mic'd, dry, isolated single sound effect, no music, no reverb. Mechanical aviation cockpit hardware.",
+    "requestedDuration": 0.4,
+    "loop": false,
+    "apiLoop": false,
+    "lufsTarget": -14,
+    "processing": [
+      "trimmed",
+      "gain -1.1 dB (from -15.8 LUFS)",
+      "reprocess: trimmed, gain -2.1 dB (peak)"
+    ],
+    "generatedAt": "2026-09-22T18:31:31.874Z",
+    "duration": 0.385
+  },
+  "breaker_pull": {
+    "file": "breaker_pull.mp3",
+    "kind": "sfx",
+    "method": "sound-generation",
+    "prompt": "Loud sharp click: a push-pull circuit breaker button yanked out of an aircraft cockpit panel, crisp metallic pop. Close-mic'd, dry, isolated single sound effect, no music, no reverb. Mechanical aviation cockpit hardware.",
+    "requestedDuration": 0.5,
+    "loop": false,
+    "apiLoop": false,
+    "lufsTarget": -14,
+    "processing": [
+      "trimmed",
+      "gain +14.0 dB (from -36.1 LUFS)",
+      "reprocess: trimmed, gain +0.1 dB (from -22.2 LUFS) + 6.0 dB limited",
+      "reprocess: trimmed, gain -1.0 dB (from -19.5 LUFS) + 6.0 dB limited"
+    ],
+    "generatedAt": "2026-09-22T18:33:19.719Z",
+    "duration": 0.48
+  },
+  "knob_turn": {
+    "file": "knob_turn.mp3",
+    "kind": "sfx",
+    "method": "sound-generation",
+    "prompt": "Rotary knob turned through several ratchet detents, series of small clicks. Close-mic'd, dry, isolated single sound effect, no music, no reverb. Mechanical aviation cockpit hardware.",
+    "requestedDuration": 0.8,
+    "loop": false,
+    "apiLoop": false,
+    "lufsTarget": -14,
+    "processing": [
+      "trimmed",
+      "gain -0.1 dB (from -20.1 LUFS)",
+      "reprocess: trimmed, gain -0.1 dB (from -20.2 LUFS) + 6.0 dB limited"
+    ],
+    "generatedAt": "2026-09-22T18:31:33.453Z",
+    "duration": 0.751
+  },
+  "breaker_push": {
+    "file": "breaker_push.mp3",
+    "kind": "sfx",
+    "method": "sound-generation",
+    "prompt": "Aircraft circuit breaker pushed back in, firm click. Close-mic'd, dry, isolated single sound effect, no music, no reverb. Mechanical aviation cockpit hardware.",
+    "requestedDuration": 0.5,
+    "loop": false,
+    "apiLoop": false,
+    "lufsTarget": -14,
+    "processing": [
+      "trimmed",
+      "gain +2.7 dB (peak)"
+    ],
+    "generatedAt": "2026-09-22T18:31:33.635Z",
+    "duration": 0.185
+  },
+  "lever_clunk": {
+    "file": "lever_clunk.mp3",
+    "kind": "sfx",
+    "method": "sound-generation",
+    "prompt": "Heavy landing gear lever slammed down into detent, big metallic clunk. Close-mic'd, dry, isolated single sound effect, no music, no reverb. Mechanical aviation cockpit hardware.",
+    "requestedDuration": 1,
+    "loop": false,
+    "apiLoop": false,
+    "lufsTarget": -14,
+    "processing": [
+      "trimmed",
+      "gain -4.0 dB (from -10.0 LUFS)",
+      "reprocess: trimmed, gain +0.0 dB (from -14.0 LUFS)"
+    ],
+    "generatedAt": "2026-09-22T18:31:35.246Z",
+    "duration": 0.702
+  },
+  "lever_slide": {
+    "file": "lever_slide.mp3",
+    "kind": "sfx",
+    "method": "sound-generation",
+    "prompt": "Heavy metal lever sliding through a metal gate, scraping slide. Close-mic'd, dry, isolated single sound effect, no music, no reverb. Mechanical aviation cockpit hardware.",
+    "requestedDuration": 0.8,
+    "loop": false,
+    "apiLoop": false,
+    "lufsTarget": -14,
+    "processing": [
+      "trimmed",
+      "gain -1.1 dB (from -14.8 LUFS)",
+      "reprocess: trimmed, gain -0.8 dB (from -15.9 LUFS) + 2.7 dB limited"
+    ],
+    "generatedAt": "2026-09-22T18:31:35.269Z",
+    "duration": 0.763
+  },
+  "keypad_beep": {
+    "file": "keypad_beep.mp3",
+    "kind": "sfx",
+    "method": "sound-generation",
+    "prompt": "Avionics keypad button beep, clean short electronic beep. Isolated, dry, no music.",
+    "requestedDuration": 0.3,
+    "loop": false,
+    "apiLoop": false,
+    "lufsTarget": -14,
+    "processing": [
+      "trimmed",
+      "gain +2.7 dB (peak)"
+    ],
+    "generatedAt": "2026-09-22T18:31:35.434Z",
+    "duration": 0.3
+  },
+  "cover_flip": {
+    "file": "cover_flip.mp3",
+    "kind": "sfx",
+    "method": "sound-generation",
+    "prompt": "Spring-loaded guarded switch cover flipped open, plastic snap. Close-mic'd, dry, isolated single sound effect, no music, no reverb. Mechanical aviation cockpit hardware.",
+    "requestedDuration": 0.5,
+    "loop": false,
+    "apiLoop": false,
+    "lufsTarget": -14,
+    "processing": [
+      "trimmed",
+      "gain -3.9 dB (peak)"
+    ],
+    "generatedAt": "2026-09-22T18:33:07.571Z",
+    "duration": 0.135
+  },
+  "crank": {
+    "file": "crank.mp3",
+    "kind": "sfx",
+    "method": "sound-generation",
+    "prompt": "Trim wheel hand crank turned, ratcheting mechanical clicks. Close-mic'd, dry, isolated single sound effect, no music, no reverb. Mechanical aviation cockpit hardware.",
+    "requestedDuration": 1.2,
+    "loop": false,
+    "apiLoop": false,
+    "lufsTarget": -14,
+    "processing": [
+      "trimmed",
+      "gain -0.7 dB (from -21.3 LUFS)",
+      "reprocess: trimmed, gain +0.1 dB (from -21.0 LUFS) + 6.0 dB limited"
+    ],
+    "generatedAt": "2026-09-22T18:31:37.389Z",
+    "duration": 0.922
+  },
+  "paper": {
+    "file": "paper.mp3",
+    "kind": "sfx",
+    "method": "sound-generation",
+    "prompt": "Laminated plastic checklist card handled and flipped, crisp rustle. Close-mic'd, dry, isolated, no music.",
+    "requestedDuration": 0.8,
+    "loop": false,
+    "apiLoop": false,
+    "lufsTarget": -14,
+    "processing": [
+      "trimmed",
+      "gain +1.1 dB (from -19.5 LUFS)",
+      "reprocess: trimmed, gain +0.4 dB (from -18.4 LUFS) + 4.0 dB limited"
+    ],
+    "generatedAt": "2026-09-22T18:31:37.549Z",
+    "duration": 0.514
+  },
+  "whoosh_soft": {
+    "file": "whoosh_soft.mp3",
+    "kind": "sfx",
+    "method": "sound-generation",
+    "prompt": "Soft short air whoosh, subtle swish for a camera move. Isolated, no music.",
+    "requestedDuration": 0.5,
+    "loop": false,
+    "apiLoop": false,
+    "lufsTarget": -14,
+    "processing": [
+      "trimmed",
+      "gain -0.6 dB (from -18.5 LUFS)",
+      "reprocess: trimmed, gain -0.2 dB (from -19.1 LUFS) + 5.3 dB limited"
+    ],
+    "generatedAt": "2026-09-22T18:31:38.709Z",
+    "duration": 0.465
+  },
+  "strike": {
+    "file": "strike.mp3",
+    "kind": "sfx",
+    "method": "sound-generation",
+    "prompt": "Harsh aggressive electronic error buzzer with a mechanical jolt, failed system and a short warning horn blast. Isolated game sound effect, no music.",
+    "requestedDuration": 1.5,
+    "loop": false,
+    "apiLoop": false,
+    "lufsTarget": -14,
+    "processing": [
+      "trimmed",
+      "gain -9.9 dB (from -4.1 LUFS)",
+      "reprocess: trimmed, gain -0.4 dB (from -13.6 LUFS)"
+    ],
+    "generatedAt": "2026-09-22T18:31:39.425Z",
+    "duration": 1.057
+  },
+  "module_solved": {
+    "file": "module_solved.mp3",
+    "kind": "sfx",
+    "method": "sound-generation",
+    "prompt": "Satisfying success sound: heavy relay clunk followed by a bright two-tone confirmation chime, like a system coming back online. Isolated game sound effect, no music.",
+    "requestedDuration": 1.5,
+    "loop": false,
+    "apiLoop": false,
+    "lufsTarget": -14,
+    "processing": [
+      "trimmed",
+      "gain +0.6 dB (from -14.6 LUFS)",
+      "reprocess: trimmed, gain -1.2 dB (from -12.8 LUFS)"
+    ],
+    "generatedAt": "2026-09-22T18:31:39.784Z",
+    "duration": 0.832
+  },
+  "master_caution": {
+    "file": "master_caution.mp3",
+    "kind": "sfx",
+    "method": "sound-generation",
+    "prompt": "Airliner cockpit master caution alert: triple electronic chime, ding ding ding. Isolated game sound effect, no music.",
+    "requestedDuration": 1.5,
+    "loop": false,
+    "apiLoop": false,
+    "lufsTarget": -14,
+    "processing": [
+      "trimmed",
+      "gain -8.8 dB (from -5.2 LUFS)",
+      "reprocess: trimmed, gain +0.0 dB (from -14.0 LUFS)"
+    ],
+    "generatedAt": "2026-09-22T18:31:40.619Z",
+    "duration": 1.042
+  },
+  "master_warning_loop": {
+    "file": "master_warning_loop.mp3",
+    "kind": "sfx",
+    "method": "sound-generation",
+    "prompt": "Continuous airliner cockpit master warning alarm, repeating fire bell style ringing alarm, steady rhythm. Isolated, no music.",
+    "requestedDuration": 3,
+    "loop": true,
+    "apiLoop": true,
+    "lufsTarget": -16,
+    "processing": [
+      "gain -10.8 dB (from -5.2 LUFS)"
+    ],
+    "generatedAt": "2026-09-22T18:31:42.333Z",
+    "duration": 3
+  },
+  "stall_shaker_loop": {
+    "file": "stall_shaker_loop.mp3",
+    "kind": "sfx",
+    "method": "sound-generation",
+    "prompt": "Aircraft stick shaker stall warning, loud continuous mechanical rattling vibration of the control column. Isolated, no music.",
+    "requestedDuration": 3,
+    "loop": true,
+    "apiLoop": true,
+    "lufsTarget": -16,
+    "processing": [
+      "gain -0.7 dB (from -15.3 LUFS)"
+    ],
+    "generatedAt": "2026-09-22T18:31:42.833Z",
+    "duration": 3
+  },
+  "seatbelt_chime": {
+    "file": "seatbelt_chime.mp3",
+    "kind": "sfx",
+    "method": "sound-generation",
+    "prompt": "Airliner cabin seatbelt sign chime, single soft two-tone ding. Isolated, no music.",
+    "requestedDuration": 1.5,
+    "loop": false,
+    "apiLoop": false,
+    "lufsTarget": -14,
+    "processing": [
+      "trimmed",
+      "gain -4.4 dB (from -9.6 LUFS)",
+      "reprocess: trimmed, gain +0.0 dB (from -14.0 LUFS)"
+    ],
+    "generatedAt": "2026-09-22T18:31:42.888Z",
+    "duration": 0.894
+  },
+  "needy_alert": {
+    "file": "needy_alert.mp3",
+    "kind": "sfx",
+    "method": "sound-generation",
+    "prompt": "Urgent two-tone electronic alert beeps, a system needs attention. Isolated game sound effect, no music.",
+    "requestedDuration": 1,
+    "loop": false,
+    "apiLoop": false,
+    "lufsTarget": -14,
+    "processing": [
+      "trimmed",
+      "gain -2.1 dB (from -11.9 LUFS)",
+      "reprocess: trimmed, gain +0.0 dB (from -14.0 LUFS)"
+    ],
+    "generatedAt": "2026-09-22T18:31:44.090Z",
+    "duration": 0.505
+  },
+  "radio_squelch_on": {
+    "file": "radio_squelch_on.mp3",
+    "kind": "sfx",
+    "method": "sound-generation",
+    "prompt": "VHF aviation radio squelch break, very short burst of static as a transmission starts. Isolated, no voices, no music.",
+    "requestedDuration": 0.3,
+    "loop": false,
+    "apiLoop": false,
+    "lufsTarget": -14,
+    "processing": [
+      "trimmed",
+      "gain -2.9 dB (peak)"
+    ],
+    "generatedAt": "2026-09-22T18:31:44.990Z",
+    "duration": 0.3
+  },
+  "timer_tick_fast": {
+    "file": "timer_tick_fast.mp3",
+    "kind": "sfx",
+    "method": "sound-generation",
+    "prompt": "Single high-pitched urgent digital tick, very short sharp electronic blip. Isolated, dry, no music.",
+    "requestedDuration": 0.2,
+    "loop": false,
+    "apiLoop": false,
+    "lufsTarget": -14,
+    "processing": [
+      "trimmed",
+      "gain +1.3 dB (peak)"
+    ],
+    "generatedAt": "2026-09-22T18:31:44.990Z",
+    "duration": 0.2
+  },
+  "radio_squelch_off": {
+    "file": "radio_squelch_off.mp3",
+    "kind": "sfx",
+    "method": "sound-generation",
+    "prompt": "VHF aviation radio squelch tail, short static burst with a roger beep as a transmission ends. Isolated, no voices, no music.",
+    "requestedDuration": 0.4,
+    "loop": false,
+    "apiLoop": false,
+    "lufsTarget": -14,
+    "processing": [
+      "trimmed",
+      "gain -5.3 dB (from -8.7 LUFS)"
+    ],
+    "generatedAt": "2026-09-22T18:31:45.967Z",
+    "duration": 0.4
+  },
+  "radio_connect": {
+    "file": "radio_connect.mp3",
+    "kind": "sfx",
+    "method": "sound-generation",
+    "prompt": "Radio tuning into a channel: dial sweeping through static and whistles, then locks onto a clear carrier. No voices, no music.",
+    "requestedDuration": 2,
+    "loop": false,
+    "apiLoop": false,
+    "lufsTarget": -14,
+    "processing": [
+      "trimmed",
+      "gain -1.1 dB (from -13.2 LUFS)"
+    ],
+    "generatedAt": "2026-09-22T18:31:47.088Z",
+    "duration": 2
+  },
+  "radio_static_loop": {
+    "file": "radio_static_loop.mp3",
+    "kind": "sfx",
+    "method": "sound-generation",
+    "prompt": "Quiet steady VHF radio background hiss with faint occasional crackle. No voices, no music.",
+    "requestedDuration": 4,
+    "loop": true,
+    "apiLoop": true,
+    "lufsTarget": -28,
+    "processing": [
+      "gain -2.8 dB (from -25.2 LUFS)"
+    ],
+    "generatedAt": "2026-09-22T18:31:48.377Z",
+    "duration": 4
+  },
+  "turbulence_rattle": {
+    "file": "turbulence_rattle.mp3",
+    "kind": "sfx",
+    "method": "sound-generation",
+    "prompt": "Aircraft turbulence inside the cabin: fuselage creaks, overhead bins and cockpit fittings rattling and shaking. No voices, no music.",
+    "requestedDuration": 3,
+    "loop": false,
+    "apiLoop": false,
+    "lufsTarget": -14,
+    "processing": [
+      "trimmed",
+      "gain -1.0 dB (from -19.9 LUFS)",
+      "reprocess: trimmed, gain -0.1 dB (from -20.8 LUFS) + 6.0 dB limited"
+    ],
+    "generatedAt": "2026-09-22T18:31:50.786Z",
+    "duration": 2.783
+  },
+  "engine_drone_loop": {
+    "file": "engine_drone_loop.mp3",
+    "kind": "sfx",
+    "method": "sound-generation",
+    "prompt": "Inside a jet airliner cockpit at cruise: deep constant engine drone and airflow rumble. Seamless ambience, no music, no voices.",
+    "requestedDuration": 8,
+    "loop": true,
+    "apiLoop": true,
+    "lufsTarget": -24,
+    "processing": [
+      "gain -10.1 dB (from -13.9 LUFS)"
+    ],
+    "generatedAt": "2026-09-22T18:31:50.819Z",
+    "duration": 8
+  },
+  "rain_windshield_loop": {
+    "file": "rain_windshield_loop.mp3",
+    "kind": "sfx",
+    "method": "sound-generation",
+    "prompt": "Heavy rain hammering an aircraft cockpit windshield plus strong wind. Seamless ambience, no music, no voices.",
+    "requestedDuration": 8,
+    "loop": true,
+    "apiLoop": true,
+    "lufsTarget": -24,
+    "processing": [
+      "gain -15.4 dB (from -8.6 LUFS)"
+    ],
+    "generatedAt": "2026-09-22T18:31:51.450Z",
+    "duration": 8
+  },
+  "thunder_near": {
+    "file": "thunder_near.mp3",
+    "kind": "sfx",
+    "method": "sound-generation",
+    "prompt": "Very close violent thunder crack followed by a heavy rumble. No rain, no music.",
+    "requestedDuration": 5,
+    "loop": false,
+    "apiLoop": false,
+    "lufsTarget": -14,
+    "processing": [
+      "trimmed",
+      "gain -8.3 dB (from -5.7 LUFS)",
+      "reprocess: trimmed, gain +0.0 dB (from -14.0 LUFS)"
+    ],
+    "generatedAt": "2026-09-22T18:31:52.959Z",
+    "duration": 4.49
+  },
+  "thunder_far": {
+    "file": "thunder_far.mp3",
+    "kind": "sfx",
+    "method": "sound-generation",
+    "prompt": "Distant rolling thunder, long low rumble. No music.",
+    "requestedDuration": 6,
+    "loop": false,
+    "apiLoop": false,
+    "lufsTarget": -14,
+    "processing": [
+      "trimmed",
+      "gain -0.3 dB (from -15.8 LUFS)",
+      "reprocess: trimmed, gain +0.0 dB (from -16.1 LUFS) + 2.1 dB limited"
+    ],
+    "generatedAt": "2026-09-22T18:31:53.149Z",
+    "duration": 5.646
+  },
+  "crash": {
+    "file": "crash.mp3",
+    "kind": "sfx",
+    "method": "sound-generation",
+    "prompt": "Cartoonish but big plane crash: descending falling whistle, huge crunching impact, metal debris clattering, then a single last metal clang. No music.",
+    "requestedDuration": 5,
+    "loop": false,
+    "apiLoop": false,
+    "lufsTarget": -14,
+    "processing": [
+      "trimmed",
+      "gain -5.4 dB (from -8.6 LUFS)",
+      "reprocess: trimmed, gain +0.0 dB (from -14.0 LUFS)"
+    ],
+    "generatedAt": "2026-09-22T18:31:54.474Z",
+    "duration": 4.039
+  },
+  "applause": {
+    "file": "applause.mp3",
+    "kind": "sfx",
+    "method": "sound-generation",
+    "prompt": "Airplane cabin full of passengers cheering and applauding in relief, whoops and clapping. No music.",
+    "requestedDuration": 5,
+    "loop": false,
+    "apiLoop": false,
+    "lufsTarget": -14,
+    "processing": [
+      "trimmed",
+      "gain -1.0 dB (from -13.7 LUFS)",
+      "reprocess: trimmed, gain -0.1 dB (from -14.6 LUFS)"
+    ],
+    "generatedAt": "2026-09-22T18:31:55.686Z",
+    "duration": 4.919
+  },
+  "touchdown": {
+    "file": "touchdown.mp3",
+    "kind": "sfx",
+    "method": "sound-generation",
+    "prompt": "Airliner landing: tyres chirp and thump onto the runway, then reverse thrust roar winding down. No music.",
+    "requestedDuration": 5,
+    "loop": false,
+    "apiLoop": false,
+    "lufsTarget": -14,
+    "processing": [
+      "trimmed",
+      "gain -8.3 dB (from -5.7 LUFS)"
+    ],
+    "generatedAt": "2026-09-22T18:31:55.890Z",
+    "duration": 4.848
+  },
+  "coffee_slurp": {
+    "file": "coffee_slurp.mp3",
+    "kind": "sfx",
+    "method": "sound-generation",
+    "prompt": "Someone loudly slurping hot coffee from a mug, close to a microphone. Isolated, no music.",
+    "requestedDuration": 1.2,
+    "loop": false,
+    "apiLoop": false,
+    "lufsTarget": -14,
+    "processing": [
+      "trimmed",
+      "gain -7.4 dB (from -6.6 LUFS)",
+      "reprocess: trimmed, gain -0.4 dB (from -13.6 LUFS)"
+    ],
+    "generatedAt": "2026-09-22T18:31:56.537Z",
+    "duration": 1.053
+  },
+  "nails_tapping": {
+    "file": "nails_tapping.mp3",
+    "kind": "sfx",
+    "method": "sound-generation",
+    "prompt": "Long acrylic fingernails impatiently tapping on a desk, rhythmic clicking drumming. Close-mic'd, isolated, no music.",
+    "requestedDuration": 2,
+    "loop": false,
+    "apiLoop": false,
+    "lufsTarget": -14,
+    "processing": [
+      "trimmed",
+      "gain +12.0 dB (from -37.6 LUFS)",
+      "reprocess: trimmed, gain +0.0 dB (from -25.6 LUFS) + 6.0 dB limited",
+      "reprocess: trimmed, gain -1.1 dB (from -20.9 LUFS) + 6.0 dB limited"
+    ],
+    "generatedAt": "2026-09-22T18:31:57.682Z",
+    "duration": 1.731
+  },
+  "gpws_pull_up": {
+    "file": "gpws_pull_up.mp3",
+    "kind": "tts",
+    "method": "sound-generation",
+    "prompt": "Robotic synthetic male cockpit ground proximity warning system voice clearly saying \"PULL UP, PULL UP\". Flat monotone computerized aviation alert voice, no music.",
+    "requestedDuration": 2,
+    "loop": false,
+    "apiLoop": false,
+    "lufsTarget": -14,
+    "processing": [
+      "trimmed",
+      "gain -4.6 dB (from -9.4 LUFS)",
+      "reprocess: trimmed, gain +0.0 dB (from -14.0 LUFS)"
+    ],
+    "generatedAt": "2026-09-22T18:31:57.937Z",
+    "duration": 1.891
+  },
+  "gpws_terrain": {
+    "file": "gpws_terrain.mp3",
+    "kind": "tts",
+    "method": "sound-generation",
+    "prompt": "Robotic synthetic male cockpit ground proximity warning system voice clearly saying \"TERRAIN, TERRAIN\". Flat monotone computerized aviation alert voice, no music.",
+    "requestedDuration": 2,
+    "loop": false,
+    "apiLoop": false,
+    "lufsTarget": -14,
+    "processing": [
+      "trimmed",
+      "gain -9.0 dB (from -5.0 LUFS)"
+    ],
+    "generatedAt": "2026-09-22T18:31:58.507Z",
+    "duration": 1.718
+  },
+  "gpws_sink_rate": {
+    "file": "gpws_sink_rate.mp3",
+    "kind": "tts",
+    "method": "sound-generation",
+    "prompt": "Robotic synthetic male cockpit ground proximity warning system voice clearly saying \"SINK RATE\". Flat monotone computerized aviation alert voice, no music.",
+    "requestedDuration": 1.5,
+    "loop": false,
+    "apiLoop": false,
+    "lufsTarget": -14,
+    "processing": [
+      "reprocess: trimmed, gain -3.6 dB (from -10.4 LUFS)"
+    ],
+    "generatedAt": "2026-09-22T18:35:16.539Z",
+    "duration": 0.6
+  },
+  "gpws_too_low": {
+    "file": "gpws_too_low.mp3",
+    "kind": "tts",
+    "method": "sound-generation",
+    "prompt": "Robotic synthetic male cockpit ground proximity warning system voice clearly saying \"TOO LOW, GEAR\". Flat monotone computerized aviation alert voice, no music.",
+    "requestedDuration": 2,
+    "loop": false,
+    "apiLoop": false,
+    "lufsTarget": -14,
+    "processing": [
+      "trimmed",
+      "gain -6.4 dB (from -7.6 LUFS)",
+      "reprocess: trimmed, gain -1.0 dB (from -13.0 LUFS)"
+    ],
+    "generatedAt": "2026-09-22T18:31:59.857Z",
+    "duration": 1.538
+  },
+  "gpws_minimums": {
+    "file": "gpws_minimums.mp3",
+    "kind": "tts",
+    "method": "sound-generation",
+    "prompt": "Robotic synthetic male cockpit ground proximity warning system voice clearly saying \"MINIMUMS\". Flat monotone computerized aviation alert voice, no music.",
+    "requestedDuration": 1.5,
+    "loop": false,
+    "apiLoop": false,
+    "lufsTarget": -14,
+    "processing": [
+      "trimmed",
+      "gain -3.7 dB (from -10.3 LUFS)",
+      "reprocess: trimmed, gain -1.9 dB (from -12.1 LUFS)"
+    ],
+    "generatedAt": "2026-09-22T18:32:00.364Z",
+    "duration": 0.427
+  },
+  "gpws_retard": {
+    "file": "gpws_retard.mp3",
+    "kind": "tts",
+    "method": "sound-generation",
+    "prompt": "Robotic synthetic male cockpit ground proximity warning system voice clearly saying \"RETARD, RETARD\". Flat monotone computerized aviation alert voice, no music.",
+    "requestedDuration": 2,
+    "loop": false,
+    "apiLoop": false,
+    "lufsTarget": -14,
+    "processing": [
+      "trimmed",
+      "gain -6.6 dB (from -7.4 LUFS)",
+      "reprocess: trimmed, gain -0.4 dB (from -13.6 LUFS)"
+    ],
+    "generatedAt": "2026-09-22T18:32:01.900Z",
+    "duration": 1.651
+  },
+  "music_hold": {
+    "file": "music_hold.mp3",
+    "kind": "music",
+    "method": "music",
+    "prompt": "Cheesy, slightly out-of-tune corporate \"please hold\" elevator muzak. Smooth jazz with a cheap, thin synth lead, soft electric piano, lazy bass and brushed drums. Instrumental, loopable, steady tempo, no intro or ending.",
+    "requestedDuration": 30,
+    "loop": true,
+    "apiLoop": false,
+    "lufsTarget": -20,
+    "processing": [
+      "crossfade-loop 2.00s",
+      "gain -6.8 dB (from -13.2 LUFS)"
+    ],
+    "generatedAt": "2026-09-22T18:32:06.543Z",
+    "duration": 30.078
+  },
+  "music_tension": {
+    "file": "music_tension.mp3",
+    "kind": "music",
+    "method": "music",
+    "prompt": "Tense, pulsing low synth bass ostinato with taiko drum percussion, dark cinematic tension bed for a video game. Not melodic, sparse mid-range to leave room for dialogue. Instrumental, loopable, steady tempo, no intro or ending.",
+    "requestedDuration": 30,
+    "loop": true,
+    "apiLoop": false,
+    "lufsTarget": -20,
+    "processing": [
+      "crossfade-loop 2.00s",
+      "gain -7.3 dB (from -12.7 LUFS)"
+    ],
+    "generatedAt": "2026-09-22T18:32:31.884Z",
+    "duration": 30.078
+  }
+}
